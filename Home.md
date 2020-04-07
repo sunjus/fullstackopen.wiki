@@ -8,8 +8,8 @@ practical work 다하고
 
 *** 
 
-****React, Redux, Node.js, MangoDB, GraphQL, TypeScript 배운다! 
-결과적으로 Single page application(*SPA) with ReactJS (*REST APIs는 Node.js로 만든다) 만드는 것이 이 코스의 목표! 
+****React, Redux, Node.js, MangoDB, GraphQL, TypeScript 배운다!   
+결과적으로 Single page application(*SPA) with ReactJS (*REST APIs는 Node.js로 만든다) 만드는 것이 이 코스의 목표!!!  
  또 debugging, configuration, managing runtime environments, NoSQL databases 다룬다.****
 
 * SPA 는 하나의 HTML 파일 혹은 페이지를 이용해서 다양한 기능한 가진 앱을 만드는 것.
