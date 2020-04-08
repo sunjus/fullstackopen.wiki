@@ -26,6 +26,7 @@ credits 얻을 수 있고
 ****web development의 기초에 대해 알아보고,****
 ****web application development의 발전사에 대해 알아본다.****
 
+7/Apr
 웹, 앱, 웹앱에 개념이 헷갈렸는데
 * 웹은 www. 
 * 앱은 하나의 독립 프로그램. =네이티브앱 ; 안드로이드용 프로그램, 리눅스용 프로그램.. 각자의 언어가 있음. os의 기능을 다 쓸 수 있으니까 빠르고 효율적.
@@ -36,5 +37,17 @@ credits 얻을 수 있고
 웹어플리케이션(웹앱)은 네이트브어플리케이션(앱)과 비교해야 한다. 핸드폰앱은 핸드폰네이티브앱의 줄임말.
 
 이 코스는  JS나 다른 지식은 없어도 되는데 프로그래밍 스킬, 웹프로그래밍과 디비의 기본 지식, Git 사용기술, 문제해결능력이 있으면 좋다.
+
+
+****Part 0 - Fundamentals****
+8/Apr
+****Rule of Web development****
+ Keep the developer ****console**** open in my browser
+ * Network tab is open
+ * Disable cache option as shown
+ * Preserve log
+
+
+Communicate ; server and browser by HTTP protocal
 
 
