@@ -40,7 +40,11 @@ credits 얻을 수 있고
 
 
 ****Part 0 - Fundamentals****
+
+
 8/Apr
+
+
 ****Rule of Web development****
  Keep the developer ****console**** open in my browser
  * Network tab is open
@@ -48,6 +52,6 @@ credits 얻을 수 있고
  * Preserve log
 
 
-Communicate ; server and browser by HTTP protocal
+ Communicate ; server and browser by HTTP protocal
 
 
