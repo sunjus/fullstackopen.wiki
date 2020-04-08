@@ -46,6 +46,8 @@ credits 얻을 수 있고
 
 
 ****Rule of Web development****
+
+
  Keep the developer ****console**** open in my browser
  * Network tab is open
  * Disable cache option as shown
