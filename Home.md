@@ -12,7 +12,7 @@ credits 얻을 수 있고
 결과적으로 Single page application(*SPA) with ReactJS (*REST APIs는 Node.js로 만든다) 만드는 것이 이 코스의 목표!!!  
  또 debugging, configuration, managing runtime environments, NoSQL databases 다룬다.****
 
-* SPA 는 하나의 HTML 파일 혹은 페이지를 이용해서 다양한 기능한 가진 앱을 만드는 것.
+* SPA 는 하나의 HTML 파일 혹은 페이지를 이용해서 다양한 기능을 가진 앱을 만드는 것.
 옛날에는 HTML 파일을 여러개 만들었는데 이제는 HTML은 하나만 두고 자바스크립트로 컨트롤한다.
 
 * REST(Representational State Transfer)는 월드 와이드 웹과 같은 분산 하이퍼미디어 시스템을 위한 소프트웨어 아키텍처의 한 형식이다. 이 용어는 로이 필딩(Roy Fielding)의 2000년 박사학위 논문에서 소개되었다. 필딩은 HTTP의 주요 저자 중 한 사람이다. 이 개념은 네트워킹 문화에 널리 퍼졌다.
@@ -64,12 +64,21 @@ credits 얻을 수 있고
 * request
 * response
 * close
+
+
 * 장점 ; 불특정 다수를 대상으로 하는 서비스에는 적합하다. 클라이언트와 서버가 계속 연결된 형태가 아니기 떄문에 클라이언트와 서버간의 최대 연결수보다 훨씬 많은 요청과 응답을 처리할 수 있다.
 * 단점 ; 연결을 끊어버리기 때문에 클라이언트의 이전 상황을 알 수 없다. 이러한 특징을 무상태 stateless라 한다. 이러한 특징 때문에 정보를 유지하기 위해 cookie와 같은 기술이 등장했다.
 
 * 요청 방법 ; GET, PUT, POST, PUSH, OPTIONS 등의 요청 방식
 * 요청 URL 요청하는 지원의 위치를 명시한다.
 * Unicode 포맷 중 하나인 Utf-8 ; 컴퓨터가 내부적으로 글자를 표현 represent 하는 방법 들 중에서 요즘 가장 많이 쓰는 포맷.
+
+****DOM****
+
+
+The Document Object Model (DOM) is a cross-platform and language-independent interface that treats an XML or HTML document as a tree structure wherein each node is an object representing a part of the document. The DOM represents a document with a logical tree. Each branch of the tree ends in a node, and each node contains objects. DOM methods allow programmatic access to the tree; with them one can change the structure, style or content of a document. Nodes can have event handlers attached to them. Once an event is triggered, the event handlers get executed.[2]
+
+The principal standardization of the DOM was handled by the World Wide Web Consortium, which last developed a recommendation in 2004. WHATWG took over development of the standard, publishing it as a living document. The W3C now publishes stable snapshots of the WHATWG standard.
 
 
 
