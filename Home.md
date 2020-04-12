@@ -57,3 +57,20 @@ credits 얻을 수 있고
  Communicate ; server and browser by HTTP protocal
 
 
+10/Apr
+
+****HTTP 작동방식****
+* connect
+* request
+* response
+* close
+* 장점 ; 불특정 다수를 대상으로 하는 서비스에는 적합하다. 클라이언트와 서버가 계속 연결된 형태가 아니기 떄문에 클라이언트와 서버간의 최대 연결수보다 훨씬 많은 요청과 응답을 처리할 수 있다.
+* 단점 ; 연결을 끊어버리기 때문에 클라이언트의 이전 상황을 알 수 없다. 이러한 특징을 무상태 stateless라 한다. 이러한 특징 때문에 정보를 유지하기 위해 cookie와 같은 기술이 등장했다.
+
+* 요청 방법 ; GET, PUT, POST, PUSH, OPTIONS 등의 요청 방식
+* 요청 URL 요청하는 지원의 위치를 명시한다.
+* Unicode 포맷 중 하나인 Utf-8 ; 컴퓨터가 내부적으로 글자를 표현 represent 하는 방법 들 중에서 요즘 가장 많이 쓰는 포맷.
+
+
+
+
