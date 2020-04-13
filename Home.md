@@ -54,16 +54,19 @@ credits 얻을 수 있고
  * Preserve log
 
 
- Communicate ; server and browser by HTTP protocal
+ Communicate ; server and browser by Hypertext transfer protocol
 
 
 10/Apr
 
 ****HTTP 작동방식****
-* connect
-* request
-* response
-* close
+HTTP는 클라이언트/서버 모델을 따른다.
+
+
+* connect ->
+* request ->
+* response <-
+* close ->
 
 
 * 장점 ; 불특정 다수를 대상으로 하는 서비스에는 적합하다. 클라이언트와 서버가 계속 연결된 형태가 아니기 떄문에 클라이언트와 서버간의 최대 연결수보다 훨씬 많은 요청과 응답을 처리할 수 있다.
