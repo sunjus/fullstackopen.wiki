@@ -3,9 +3,16 @@ part1.a. introduction to React
 
 ****the important topic - React-library****
 
-node.js설치하는데 1시간 걸림...ㅠ
-간단한 react application 만들거다.
-****npm****(소프트웨어): Node.js 패키지 관리자. (Node.JS Package Manager) by wikipedia. :: https://opentutorials.org/module/4044/24594
+node.js 설치하고 cmd 터미널에서 node -v해서 잘 설치가 됐는지 확인하고 npx creat-react-app part1 만들고 cd part1으로 가서 npm start했다. 
+
+
+이 강의를 통해 간단한 react application 만들거다.
+
+****npm****(소프트웨어): Node.js 패키지 관리자. (Node.JS Package Manager) by wikipedia. :: 
+
+참고 강의 : https://opentutorials.org/module/4044/24594
+
+
 터미널 명령어 >> 내 컴에서는 command 명령어 $ 가 > 다!  // cd XXX : xxx로 디렉토리 변경  //  npm start : 코드 저장 후 실행해보려면 터미널에서 npm start  // 파일 지우기는 그냥 탐색기에서 하자.
 
 
