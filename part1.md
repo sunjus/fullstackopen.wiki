@@ -132,6 +132,7 @@ t.push / t.forEach ; t가 가진 각각의 위치를 돌면서 실행
 forEach는 사실 (값, 인덱스, 배열) 이렇게 3가지를 한번에 보낸다.
 
 
-
+5/11
+react에서 table 만들기 : https://code.tutsplus.com/ko/tutorials/working-with-tables-in-react-part-one--cms-29682
 
 
