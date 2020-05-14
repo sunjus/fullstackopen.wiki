@@ -132,7 +132,14 @@ t.push / t.forEach ; t가 가진 각각의 위치를 돌면서 실행
 forEach는 사실 (값, 인덱스, 배열) 이렇게 3가지를 한번에 보낸다.
 
 
-5/11
+(5/11)
 react에서 table 만들기 : https://code.tutsplus.com/ko/tutorials/working-with-tables-in-react-part-one--cms-29682
+
+
+(5/14) https://stackoverflow.com/questions/20222501/how-to-create-a-zero-filled-javascript-array-of-arbitrary-length/22209781
+
+Using an array might be the simpler choice in this case. Googling will provide you with lots of hints on how to create a zero-filled array of a desired length.
+
+https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Array/map
 
 
