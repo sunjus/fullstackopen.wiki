@@ -85,6 +85,12 @@ The Document Object Model (DOM) is a cross-platform and language-independent int
 
 
 
+(5/14)
+https://stackoverflow.com/questions/20222501/how-to-create-a-zero-filled-javascript-array-of-arbitrary-length/22209781
 
+Using an array might be the simpler choice in this case. Googling will provide you with lots of hints on how to create a zero-filled array of a desired length.
+
+
+https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Array/map
 
 
