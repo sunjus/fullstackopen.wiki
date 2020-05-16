@@ -1,0 +1,1 @@
+(5/16) part2 새파일을 만들고 part1에 courseinfo를 복사해서 붙여넣기 하면서 node_module은 삭제하고 part2에 kurssitiedot를 만들었다. -노드모듈을 그대로 재사용할 경우 에러가 생길 수 있다고 함. bash에서 kurssitiedot로 가서 npm install을 했다.설치하니까 취약점이 2개가 있다고 떴다. npm audit쳐서 알아본 결과 별거 아니라고 그냥 하랜다. npm start해서 시작했다.
