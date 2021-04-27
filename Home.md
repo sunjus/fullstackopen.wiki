@@ -94,3 +94,7 @@ Using an array might be the simpler choice in this case. Googling will provide y
 https://developer.mozilla.org/ko/docs/Web/JavaScript/Reference/Global_Objects/Array/map
 
 
+(2021/4/27)
+[vlog: RESTAPI](https://meetup.toast.com/posts/92)
+
+
